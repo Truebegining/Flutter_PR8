@@ -13,7 +13,7 @@ class CulinaryDiaryApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return RecipeProvider(
       child: MaterialApp(
-        title: 'Кулинарный дневник',
+        title: 'Кулинарный дневник.',
         theme: ThemeData(
           primarySwatch: Colors.orange,
           visualDensity: VisualDensity.adaptivePlatformDensity,
